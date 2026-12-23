@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Martin Luk 2026 美港股策略看板</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #0b0f17;
+      --content: #0f1522;
+      --card: #131b2c;
+      --sidebar: #182235;
+      --card-border: #24324a;
+      --border: #24324a;
+      --foreground: #e6edf7;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --error: #ef4444;
+    }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', sans-serif; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased">
+  <div class="max-w-7xl mx-auto p-4 sm:p-6 space-y-5">
+
+    <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-4 border-b border-[var(--border)]">
+      <div>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Martin Luk 2026 美港股策略看板</h1>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)] mt-1">
+          本金 USD $50,000 ｜ 單筆風險 0.3% (USD $150) ｜ 單股上限 35% ｜ 最後自動更新：<span class="font-mono">2026-12-23 HKT (公開版)</span>
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-2 text-xs">
+        <span class="px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)]">
+          美股大市：<strong>CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)</strong>
+        </span>
+        <span class="px-2.5 py-1 rounded-full bg-[var(--card)] border border-[var(--border)]">
+          港股大市：<strong>CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)</strong>
+        </span>
+      </div>
+    </header>
+
+    <section class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-2.5"><div class="flex flex-wrap items-center justify-between gap-2 text-xs"><span class="font-semibold">大市資金流向 & 多空配合指引（CMF20 + 5日多空量比）</span><span class="text-[var(--muted-foreground)]">美股：趨勢偏空但有資金承接：主力 SHORT，精選少量高分 LONG ｜ 港股：趨勢偏空但有資金承接：主力 SHORT，精選少量高分 LONG</span></div><div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2"><div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs"><div class="flex justify-between items-center gap-1"><span class="font-semibold">QQQ</span><span class="text-[var(--error)] font-mono tabular-nums">-1.30%</span></div><div class="text-[var(--muted-foreground)] mt-0.5">納指100 ETF ｜ 強勢</div><div class="mt-1 font-mono tabular-nums text-[var(--success)]">CMF +0.249 (淨流入)｜量比 2.1x</div></div><div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs"><div class="flex justify-between items-center gap-1"><span class="font-semibold">SPY</span><span class="text-[var(--error)] font-mono tabular-nums">-0.38%</span></div><div class="text-[var(--muted-foreground)] mt-0.5">標普500 ETF ｜ 震盪偏空</div><div class="mt-1 font-mono tabular-nums text-[var(--success)]">CMF +0.199 (淨流入)｜量比 7.1x</div></div><div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs"><div class="flex justify-between items-center gap-1"><span class="font-semibold">IWM</span><span class="text-[var(--error)] font-mono tabular-nums">-0.75%</span></div><div class="text-[var(--muted-foreground)] mt-0.5">羅素2000 ETF ｜ 震盪偏空</div><div class="mt-1 font-mono tabular-nums text-[var(--success)]">CMF +0.074 (淨流入)｜量比 7.6x</div></div><div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs"><div class="flex justify-between items-center gap-1"><span class="font-semibold">^HSI</span><span class="text-[var(--success)] font-mono tabular-nums">+0.95%</span></div><div class="text-[var(--muted-foreground)] mt-0.5">恒生指數 ｜ 震盪偏空</div><div class="mt-1 font-mono tabular-nums text-[var(--success)]">CMF +0.151 (淨流入)｜量比 3.0x</div></div><div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs"><div class="flex justify-between items-center gap-1"><span class="font-semibold">2800.HK</span><span class="text-[var(--error)] font-mono tabular-nums">-0.45%</span></div><div class="text-[var(--muted-foreground)] mt-0.5">盈富基金 ｜ 弱勢</div><div class="mt-1 font-mono tabular-nums text-[var(--success)]">CMF +0.112 (淨流入)｜量比 5.2x</div></div><div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs"><div class="flex justify-between items-center gap-1"><span class="font-semibold">3033.HK</span><span class="text-[var(--success)] font-mono tabular-nums">+0.06%</span></div><div class="text-[var(--muted-foreground)] mt-0.5">南方恒生科技 ｜ 弱勢</div><div class="mt-1 font-mono tabular-nums text-[var(--muted-foreground)]">CMF -0.019 (中性)</div></div></div></section>
+
+    <nav class="flex gap-2 overflow-x-auto whitespace-nowrap border-b border-[var(--border)] pb-2">
+      <button onclick="switchTab('signals')" id="tab-signals" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">
+        即時訊號 (38)
+      </button>
+      <button onclick="switchTab('review')" id="tab-review" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)]">
+        琴日戰績覆盤 (+3.61R)
+      </button>
+      <button onclick="switchTab('backtest')" id="tab-backtest" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)]">
+        1年歷史回測 (+111.36R)
+      </button>
+      
+      <button onclick="switchTab('calc')" id="tab-calc" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)]">
+        倉位計算機
+      </button>
+    </nav>
+
+    <section id="panel-signals" class="space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-col lg:flex-row gap-3 lg:items-center lg:justify-between">
+        <div class="flex flex-wrap gap-2 items-center">
+          <div class="flex rounded-lg overflow-hidden border border-[var(--border)] text-xs">
+            <button onclick="setFilter('market','ALL')" data-mkt="ALL" class="mkt-btn px-3 py-1.5 bg-[var(--primary)] text-[var(--primary-foreground)]">全部市場</button>
+            <button onclick="setFilter('market','US')" data-mkt="US" class="mkt-btn px-3 py-1.5 bg-[var(--card)] text-[var(--foreground)]">美股 US</button>
+            <button onclick="setFilter('market','HK')" data-mkt="HK" class="mkt-btn px-3 py-1.5 bg-[var(--card)] text-[var(--foreground)]">港股 HK</button>
+          </div>
+          <div class="flex rounded-lg overflow-hidden border border-[var(--border)] text-xs">
+            <button onclick="setFilter('dir','ALL')" data-dir="ALL" class="dir-btn px-3 py-1.5 bg-[var(--primary)] text-[var(--primary-foreground)]">雙向</button>
+            <button onclick="setFilter('dir','LONG')" data-dir="LONG" class="dir-btn px-3 py-1.5 bg-[var(--card)] text-[var(--foreground)]">做多 LONG</button>
+            <button onclick="setFilter('dir','SHORT')" data-dir="SHORT" class="dir-btn px-3 py-1.5 bg-[var(--card)] text-[var(--foreground)]">做空 SHORT</button>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-2 items-center">
+          <input id="search-input" type="text" placeholder="搜尋股票代碼或名稱..." oninput="renderSignals()"
+            class="px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder-[var(--placeholder)] min-w-[180px]" />
+          <select id="sort-select" onchange="renderSignals()"
+            class="px-3 py-1.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">
+            <option value="score">排序：評分最高</option>
+            <option value="stop">排序：止蝕最窄</option>
+            <option value="adr">排序：ADR 最高</option>
+            <option value="pos">排序：部位佔比</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">篩選後訊號</div>
+          <div id="kpi-count" class="text-xl font-bold tabular-nums mt-1">38</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">做多 / 做空</div>
+          <div id="kpi-split" class="text-xl font-bold tabular-nums mt-1">-</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">平均止蝕距離</div>
+          <div id="kpi-stop" class="text-xl font-bold tabular-nums mt-1">-</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">單筆最大風險</div>
+          <div class="text-xl font-bold tabular-nums mt-1 text-[var(--error)]">USD $150</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 xl:grid-cols-3 gap-4 items-start">
+        <div class="xl:col-span-2 bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs">
+              <thead class="bg-[var(--sidebar)] text-[var(--muted-foreground)] border-b border-[var(--border)]">
+                <tr>
+                  <th class="text-left px-3 py-2.5 font-medium">股票</th>
+                  <th class="text-left px-2 py-2.5 font-medium">方向</th>
+                  <th class="text-right px-2 py-2.5 font-medium">評分</th>
+                  <th class="text-right px-2 py-2.5 font-medium">入場價</th>
+                  <th class="text-right px-2 py-2.5 font-medium">止蝕價</th>
+                  <th class="text-right px-2 py-2.5 font-medium">部位 (股)</th>
+                  <th class="text-right px-3 py-2.5 font-medium">佔比</th>
+                </tr>
+              </thead>
+              <tbody id="signals-tbody" class="divide-y divide-[var(--border)]"></tbody>
+            </table>
+          </div>
+        </div>
+        <div id="detail-panel" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <p class="text-xs text-[var(--muted-foreground)]">點擊左側任何一隻股票，查看完整 3R/5R 盈虧比、港股真實每手股數、均線結構同複製 WhatsApp 訊息。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-backtest" class="hidden space-y-4">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">總交易次數</div>
+          <div class="text-lg font-bold tabular-nums mt-1">799</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">勝率</div>
+          <div class="text-lg font-bold tabular-nums mt-1">31.4%</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">累積 R 值</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--success)]">+111.36R</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">獲利因子 (PF)</div>
+          <div class="text-lg font-bold tabular-nums mt-1">1.21</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">最大回撤</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--error)]">-23.6%</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">帳戶淨回報</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--success)]">+37.1%</div>
+        </div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm font-semibold">1 年資金曲線（USD $50,000 → $68,548）</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">出場規則：+3R 減倉 15% 並移止蝕至成本價，85% 以日線 9 EMA 收盤移動止盈（扣除 0.05R 滑點）</p>
+          </div>
+          <span id="bt-hover" class="text-xs font-mono tabular-nums text-[var(--muted-foreground)]">移動滑鼠睇數值</span>
+        </div>
+        <div id="equity-chart" class="w-full overflow-x-auto"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-semibold">按策略型態表現</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs">
+              <thead class="text-[var(--muted-foreground)] border-b border-[var(--border)]">
+                <tr>
+                  <th class="text-left py-2">型態</th>
+                  <th class="text-right py-2">次數</th>
+                  <th class="text-right py-2">勝率</th>
+                  <th class="text-right py-2">總 R</th>
+                  <th class="text-right py-2">平均 R</th>
+                  <th class="text-right py-2">PF</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[var(--border)]"><tr><td class="py-2 font-medium">Weak Bounce Short</td><td class="text-right py-2 tabular-nums">479</td><td class="text-right py-2 tabular-nums">33.6%</td><td class="text-right py-2 tabular-nums text-[var(--success)] font-semibold">+109.77R</td><td class="text-right py-2 tabular-nums">+0.23R</td><td class="text-right py-2 tabular-nums">1.35</td></tr><tr><td class="py-2 font-medium">Pullback to Rising EMA</td><td class="text-right py-2 tabular-nums">293</td><td class="text-right py-2 tabular-nums">28.7%</td><td class="text-right py-2 tabular-nums text-[var(--success)] font-semibold">+15.92R</td><td class="text-right py-2 tabular-nums">+0.05R</td><td class="text-right py-2 tabular-nums">1.08</td></tr><tr><td class="py-2 font-medium">Parabolic Blow-Off Short</td><td class="text-right py-2 tabular-nums">13</td><td class="text-right py-2 tabular-nums">15.4%</td><td class="text-right py-2 tabular-nums text-[var(--error)]">-6.37R</td><td class="text-right py-2 tabular-nums">-0.49R</td><td class="text-right py-2 tabular-nums">0.40</td></tr><tr><td class="py-2 font-medium">Episodic Pivot (Gap-Up)</td><td class="text-right py-2 tabular-nums">14</td><td class="text-right py-2 tabular-nums">28.6%</td><td class="text-right py-2 tabular-nums text-[var(--error)]">-7.96R</td><td class="text-right py-2 tabular-nums">-0.57R</td><td class="text-right py-2 tabular-nums">0.24</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-semibold">按市場表現</h3>
+          <div class="grid grid-cols-2 gap-3 text-xs">
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-semibold">美股 (US)</div>
+              <div class="text-[var(--muted-foreground)]">次數：<span class="text-[var(--foreground)] font-mono">545</span></div>
+              <div class="text-[var(--muted-foreground)]">勝率：<span class="text-[var(--foreground)] font-mono">31.9%</span></div>
+              <div class="text-[var(--muted-foreground)]">總 R：<span class="text-[var(--success)] font-mono font-semibold">+70.45R</span></div>
+              <div class="text-[var(--muted-foreground)]">平均 R：<span class="text-[var(--foreground)] font-mono">+0.13R</span></div>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-1">
+              <div class="font-semibold">港股 (HK)</div>
+              <div class="text-[var(--muted-foreground)]">次數：<span class="text-[var(--foreground)] font-mono">254</span></div>
+              <div class="text-[var(--muted-foreground)]">勝率：<span class="text-[var(--foreground)] font-mono">30.3%</span></div>
+              <div class="text-[var(--muted-foreground)]">總 R：<span class="text-[var(--success)] font-mono font-semibold">+40.91R</span></div>
+              <div class="text-[var(--muted-foreground)]">平均 R：<span class="text-[var(--foreground)] font-mono">+0.16R</span></div>
+            </div>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)]">回測更新時間：2026-12-22 04:30:22</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-calc" class="hidden">
+      <div class="max-w-2xl bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-4">
+        <h2 class="text-base font-semibold">Martin Luk 緊止蝕倉位計算機</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <label class="space-y-1">
+            <span class="text-[var(--muted-foreground)]">帳戶本金 (USD)</span>
+            <input id="c-eq" type="number" value="50000" oninput="calcPos()" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]" />
+          </label>
+          <label class="space-y-1">
+            <span class="text-[var(--muted-foreground)]">單筆風險百分比 (%)</span>
+            <input id="c-risk" type="number" step="0.05" value="0.3" oninput="calcPos()" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]" />
+          </label>
+          <label class="space-y-1">
+            <span class="text-[var(--muted-foreground)]">市場 / 幣別</span>
+            <select id="c-mkt" onchange="calcPos()" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+              <option value="US">美股 (USD)</option>
+              <option value="HK">港股 (HKD，匯率 7.83)</option>
+            </select>
+          </label>
+          <label class="space-y-1">
+            <span class="text-[var(--muted-foreground)]">每手股數（美股填 1）</span>
+            <input id="c-lot" type="number" value="1" oninput="calcPos()" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]" />
+          </label>
+          <label class="space-y-1">
+            <span class="text-[var(--muted-foreground)]">入場價</span>
+            <input id="c-entry" type="number" step="0.01" value="150" oninput="calcPos()" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]" />
+          </label>
+          <label class="space-y-1">
+            <span class="text-[var(--muted-foreground)]">止蝕價</span>
+            <input id="c-stop" type="number" step="0.01" value="148.2" oninput="calcPos()" class="w-full px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]" />
+          </label>
+        </div>
+        <div id="calc-out" class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs"></div>
+      </div>
+    </section>
+
+    <section id="panel-review" class="hidden space-y-4">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">嚴守止蝕 總 R</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--success)]">+3.61R</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">唔止蝕（死扛）</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--error)]">-11.46R</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">止蝕保護差額</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--primary)]">+15.07R</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">勝率 / 單日回報</div>
+          <div class="text-lg font-bold tabular-nums mt-1">47.4% <span class="text-xs text-[var(--success)]">(+1.08%)</span></div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">港股精選 Top 10</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--success)]">+3.44R</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-[var(--muted-foreground)]">美股精選 Top 9</div>
+          <div class="text-lg font-bold tabular-nums mt-1 text-[var(--success)]">+0.17R</div>
+        </div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="setReviewFilter('ALL')" data-rf="ALL" class="rf-btn px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">全部 (19)</button>
+          <button onclick="setReviewFilter('HK')" data-rf="HK" class="rf-btn px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">港股 (10)</button>
+          <button onclick="setReviewFilter('US')" data-rf="US" class="rf-btn px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">美股 (9)</button>
+          <button onclick="setReviewFilter('3R')" data-rf="3R" class="rf-btn px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">已達 3R+</button>
+          <button onclick="setReviewFilter('STOP')" data-rf="STOP" class="rf-btn px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">止蝕避險</button>
+        </div>
+        <span class="text-[var(--muted-foreground)]">覆盤日期：2026-12-22（港股 14:00 HKT 後 15m K 線｜美股完整交易日，零未來函數）</span>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs">
+            <thead class="bg-[var(--sidebar)] text-[var(--muted-foreground)] border-b border-[var(--border)]">
+              <tr>
+                <th class="text-left px-3 py-2.5 font-medium">股票</th>
+                <th class="text-left px-2 py-2.5 font-medium">方向</th>
+                <th class="text-right px-2 py-2.5 font-medium">入場 → 收市</th>
+                <th class="text-right px-2 py-2.5 font-medium">嚴守止蝕 R</th>
+                <th class="text-left px-2 py-2.5 font-medium min-w-[140px]">R 值表現條</th>
+                <th class="text-right px-2 py-2.5 font-medium">盤中最佳 R</th>
+                <th class="text-right px-3 py-2.5 font-medium">狀態 / 避險</th>
+              </tr>
+            </thead>
+            <tbody id="review-tbody" class="divide-y divide-[var(--border)]"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-autopsy" class="hidden space-y-4">
+      <div id="autopsy-root" class="space-y-4"></div>
+    </section>
+
+  </div>
+
+  <script>
+    const SIGNALS = [{"m": "HK", "t": "2313.HK", "n": "申洲國際", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 95, "e": 43.34, "sl": 43.095, "sp": 0.56, "t3": 44.074, "t5": 44.564, "cur": "HKD", "sh": 3100, "pv": 134354.0, "pu": 17154.06, "pp": 34.3, "ln": "31 手 (每手 100 股，港交所真實每手)", "adr": 3.02, "rv": 0.49, "e9": 42.91, "e21": 42.613, "e50": 41.247, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "BTSG", "n": "BrightSpring Health Services, Inc.", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 90, "e": 69.71, "sl": 68.563, "sp": 1.65, "t3": 73.152, "t5": 75.447, "cur": "USD", "sh": 130, "pv": 9062.3, "pu": 9062.3, "pp": 18.1, "ln": "美股可精確買入整股", "adr": 3.87, "rv": 0.49, "e9": 68.247, "e21": 67.632, "e50": 66.178, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "3690.HK", "n": "美團－Ｗ", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 88, "e": 68.55, "sl": 69.439, "sp": 1.3, "t3": 65.884, "t5": 64.107, "cur": "HKD", "sh": 1300, "pv": 89115.0, "pu": 11378.03, "pp": 22.8, "ln": "13 手 (每手 100 股，港交所真實每手)", "adr": 4.3, "rv": 0.22, "e9": 68.627, "e21": 68.547, "e50": 70.158, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "0992.HK", "n": "聯想集團", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 88, "e": 18.44, "sl": 18.658, "sp": 1.18, "t3": 17.786, "t5": 17.35, "cur": "HKD", "sh": 4000, "pv": 73760.0, "pu": 9417.53, "pp": 18.8, "ln": "2 手 (每手 2,000 股，港交所真實每手)", "adr": 5.35, "rv": 0.29, "e9": 18.398, "e21": 18.485, "e50": 20.576, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "6869.HK", "n": "長飛光纖光纜", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 88, "e": 80.55, "sl": 81.722, "sp": 1.46, "t3": 77.033, "t5": 74.688, "cur": "HKD", "sh": 1000, "pv": 80550.0, "pu": 10284.47, "pp": 20.6, "ln": "2 手 (每手 500 股，港交所真實每手)", "adr": 8.46, "rv": 0.65, "e9": 84.519, "e21": 85.167, "e50": 98.795, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "RKT", "n": "Rocket Companies, Inc.", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 86, "e": 15.895, "sl": 15.756, "sp": 0.87, "t3": 16.311, "t5": 16.588, "cur": "USD", "sh": 1081, "pv": 17182.5, "pu": 17182.5, "pp": 34.4, "ln": "美股可精確買入整股", "adr": 4.3, "rv": 0.73, "e9": 15.441, "e21": 15.039, "e50": 14.244, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "MSTR", "n": "Strategy Inc", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 84, "e": 57.84, "sl": 58.192, "sp": 0.61, "t3": 56.784, "t5": 56.079, "cur": "USD", "sh": 302, "pv": 17467.68, "pu": 17467.68, "pp": 34.9, "ln": "美股可精確買入整股", "adr": 7.19, "rv": 0.76, "e9": 60.736, "e21": 71.821, "e50": 93.688, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "NOW", "n": "ServiceNow, Inc.", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 84, "e": 78.565, "sl": 79.058, "sp": 0.63, "t3": 77.085, "t5": 76.098, "cur": "USD", "sh": 222, "pv": 17441.43, "pu": 17441.43, "pp": 34.9, "ln": "美股可精確買入整股", "adr": 4.11, "rv": 1.04, "e9": 79.737, "e21": 85.532, "e50": 99.335, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "CRM", "n": "Salesforce, Inc.", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 84, "e": 155.33, "sl": 156.214, "sp": 0.57, "t3": 152.678, "t5": 150.91, "cur": "USD", "sh": 112, "pv": 17396.96, "pu": 17396.96, "pp": 34.8, "ln": "美股可精確買入整股", "adr": 3.94, "rv": 0.89, "e9": 163.188, "e21": 175.884, "e50": 194.321, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "1392.HK", "n": "海清智元", "d": "LONG", "st": "Episodic Pivot (Gap-Up)", "c": 84, "e": 7.685, "sl": 7.489, "sp": 2.55, "t3": 8.274, "t5": 8.666, "cur": "HKD", "sh": 5500, "pv": 42267.5, "pu": 5396.63, "pp": 10.8, "ln": "11 手 (每手 500 股，港交所真實每手)", "adr": 13.34, "rv": 9.46, "e9": 7.177, "e21": 8.307, "e50": 11.843, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "MRNA", "n": "Moderna, Inc.", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 83, "e": 245.49, "sl": 242.606, "sp": 1.17, "t3": 254.143, "t5": 259.912, "cur": "USD", "sh": 52, "pv": 12765.48, "pu": 12765.48, "pp": 25.5, "ln": "美股可精確買入整股", "adr": 7.53, "rv": 0.78, "e9": 237.717, "e21": 235.474, "e50": 221.659, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "2097.HK", "n": "蜜雪集團", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 83, "e": 189.5, "sl": 187.718, "sp": 0.94, "t3": 194.846, "t5": 198.41, "cur": "HKD", "sh": 600, "pv": 113700.0, "pu": 14516.99, "pp": 29.0, "ln": "6 手 (每手 100 股，港交所真實每手)", "adr": 5.61, "rv": 1.47, "e9": 188.919, "e21": 182.41, "e50": 179.517, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "ULTA", "n": "Ulta Beauty, Inc.", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 82, "e": 611.09, "sl": 614.671, "sp": 0.59, "t3": 600.348, "t5": 593.187, "cur": "USD", "sh": 28, "pv": 17110.52, "pu": 17110.52, "pp": 34.2, "ln": "美股可精確買入整股", "adr": 3.64, "rv": 1.15, "e9": 626.86, "e21": 633.532, "e50": 622.355, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "2018.HK", "n": "瑞聲科技", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 82, "e": 36.56, "sl": 35.569, "sp": 2.71, "t3": 39.534, "t5": 41.516, "cur": "HKD", "sh": 1000, "pv": 36560.0, "pu": 4667.91, "pp": 9.3, "ln": "2 手 (每手 500 股，港交所真實每手)", "adr": 4.93, "rv": 0.75, "e9": 34.768, "e21": 34.542, "e50": 35.508, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "2475.HK", "n": "立訊精密", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 82, "e": 44.46, "sl": 44.927, "sp": 1.05, "t3": 43.058, "t5": 42.124, "cur": "HKD", "sh": 2500, "pv": 111150.0, "pu": 14191.41, "pp": 28.4, "ln": "25 手 (每手 100 股，港交所真實每手)", "adr": 5.59, "rv": 0.46, "e9": 44.549, "e21": 45.337, "e50": 47.699, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "2476.HK", "n": "勝宏科技", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 82, "e": 106.6, "sl": 108.462, "sp": 1.75, "t3": 101.013, "t5": 97.288, "cur": "HKD", "sh": 600, "pv": 63960.0, "pu": 8166.29, "pp": 16.3, "ln": "6 手 (每手 100 股，港交所真實每手)", "adr": 7.45, "rv": 0.5, "e9": 107.484, "e21": 107.196, "e50": 124.619, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "2899.HK", "n": "紫金礦業", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 82, "e": 24.68, "sl": 25.07, "sp": 1.58, "t3": 23.51, "t5": 22.73, "cur": "HKD", "sh": 3000, "pv": 74040.0, "pu": 9453.28, "pp": 18.9, "ln": "6 手 (每手 500 股，港交所真實每手)", "adr": 3.32, "rv": 0.24, "e9": 24.829, "e21": 25.139, "e50": 26.812, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "AMAT", "n": "Applied Materials, Inc.", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 80, "e": 312.64, "sl": 318.577, "sp": 1.9, "t3": 294.829, "t5": 282.954, "cur": "USD", "sh": 25, "pv": 7816.0, "pu": 7816.0, "pp": 15.6, "ln": "美股可精確買入整股", "adr": 5.08, "rv": 0.86, "e9": 315.822, "e21": 324.804, "e50": 361.093, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "LRCX", "n": "Lam Research Corporation", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 80, "e": 188.245, "sl": 191.657, "sp": 1.81, "t3": 178.009, "t5": 171.185, "cur": "USD", "sh": 43, "pv": 8094.53, "pu": 8094.53, "pp": 16.2, "ln": "美股可精確買入整股", "adr": 5.28, "rv": 0.87, "e9": 189.642, "e21": 195.373, "e50": 220.304, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "1211.HK", "n": "比亞迪股份", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 80, "e": 56.25, "sl": 56.535, "sp": 0.51, "t3": 55.396, "t5": 54.827, "cur": "HKD", "sh": 2400, "pv": 135000.0, "pu": 17236.54, "pp": 34.5, "ln": "24 手 (每手 100 股，港交所真實每手)", "adr": 4.54, "rv": 0.32, "e9": 56.221, "e21": 57.904, "e50": 63.46, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "INTU", "n": "Intuit Inc.", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 78, "e": 276.025, "sl": 277.966, "sp": 0.7, "t3": 270.201, "t5": 266.318, "cur": "USD", "sh": 63, "pv": 17389.57, "pu": 17389.57, "pp": 34.8, "ln": "美股可精確買入整股", "adr": 3.71, "rv": 1.14, "e9": 276.247, "e21": 283.294, "e50": 296.927, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "ADSK", "n": "Autodesk, Inc.", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 78, "e": 215.2, "sl": 217.561, "sp": 1.1, "t3": 208.117, "t5": 203.396, "cur": "USD", "sh": 63, "pv": 13557.6, "pu": 13557.6, "pp": 27.1, "ln": "美股可精確買入整股", "adr": 3.91, "rv": 1.35, "e9": 223.924, "e21": 232.889, "e50": 238.078, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "6106.HK", "n": "仙工智能", "d": "LONG", "st": "Episodic Pivot (Gap-Up)", "c": 78, "e": 54.85, "sl": 53.204, "sp": 3.0, "t3": 59.786, "t5": 63.077, "cur": "HKD", "sh": 700, "pv": 38395.0, "pu": 4902.2, "pp": 9.8, "ln": "14 手 (每手 50 股，港交所真實每手)", "adr": 9.56, "rv": 4.28, "e9": 52.117, "e21": 52.763, "e50": 55.982, "tf": "Daily", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "2687.HK", "n": "卓越睿新", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 78, "e": 40.0, "sl": 41.0, "sp": 2.5, "t3": 37.0, "t5": 35.0, "cur": "HKD", "sh": 1150, "pv": 46000.0, "pu": 5873.19, "pp": 11.7, "ln": "23 手 (每手 50 股，港交所真實每手)", "adr": 47.39, "rv": 3.4, "e9": 43.056, "e21": 63.954, "e50": 105.004, "tf": "Daily", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "6651.HK", "n": "五一視界", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 78, "e": 40.26, "sl": 40.961, "sp": 1.74, "t3": 38.156, "t5": 36.753, "cur": "HKD", "sh": 1600, "pv": 64416.0, "pu": 8224.51, "pp": 16.4, "ln": "8 手 (每手 200 股，港交所真實每手)", "adr": 7.33, "rv": 0.71, "e9": 40.434, "e21": 42.532, "e50": 47.206, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "TWST", "n": "Twist Bioscience Corporation", "d": "SHORT", "st": "Parabolic Blow-Off Short", "c": 77, "e": 139.04, "sl": 140.06, "sp": 0.73, "t3": 135.981, "t5": 133.941, "cur": "USD", "sh": 125, "pv": 17380.0, "pu": 17380.0, "pp": 34.8, "ln": "美股可精確買入整股", "adr": 7.98, "rv": 1.67, "e9": 119.218, "e21": 116.678, "e50": 123.326, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "ASTS", "n": "AST SpaceMobile, Inc.", "d": "LONG", "st": "Episodic Pivot (Gap-Up)", "c": 76, "e": 32.83, "sl": 32.262, "sp": 1.73, "t3": 34.535, "t5": 35.672, "cur": "USD", "sh": 263, "pv": 8634.29, "pu": 8634.29, "pp": 17.3, "ln": "美股可精確買入整股", "adr": 9.4, "rv": 3.17, "e9": 27.121, "e21": 27.812, "e50": 34.096, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "LUNR", "n": "Intuitive Machines, Inc.", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 76, "e": 11.255, "sl": 11.155, "sp": 0.89, "t3": 11.555, "t5": 11.755, "cur": "USD", "sh": 1500, "pv": 16882.5, "pu": 16882.5, "pp": 33.8, "ln": "美股可精確買入整股", "adr": 8.56, "rv": 1.25, "e9": 10.008, "e21": 10.136, "e50": 11.028, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "RDDT", "n": "Reddit, Inc.", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 74, "e": 113.42, "sl": 112.781, "sp": 0.56, "t3": 115.338, "t5": 116.617, "cur": "USD", "sh": 154, "pv": 17466.68, "pu": 17466.68, "pp": 34.9, "ln": "美股可精確買入整股", "adr": 5.05, "rv": 1.29, "e9": 101.893, "e21": 100.165, "e50": 110.225, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "3750.HK", "n": "寧德時代", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 74, "e": 301.0, "sl": 308.525, "sp": 2.5, "t3": 278.425, "t5": 263.375, "cur": "HKD", "sh": 100, "pv": 30100.0, "pu": 3843.11, "pp": 7.7, "ln": "1 手 (每手 100 股，港交所真實每手)", "adr": 5.3, "rv": 0.3, "e9": 301.545, "e21": 312.279, "e50": 357.464, "tf": "Daily", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "9888.HK", "n": "百度集團－Ｗ", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 74, "e": 62.05, "sl": 62.525, "sp": 0.77, "t3": 60.626, "t5": 59.676, "cur": "HKD", "sh": 2200, "pv": 136510.0, "pu": 17429.33, "pp": 34.9, "ln": "44 手 (每手 50 股，港交所真實每手)", "adr": 3.52, "rv": 0.21, "e9": 62.088, "e21": 63.787, "e50": 69.906, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "0669.HK", "n": "創科實業", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 74, "e": 134.3, "sl": 135.671, "sp": 1.02, "t3": 130.188, "t5": 127.446, "cur": "HKD", "sh": 800, "pv": 107440.0, "pu": 13717.73, "pp": 27.4, "ln": "8 手 (每手 100 股，港交所真實每手)", "adr": 3.11, "rv": 0.28, "e9": 134.693, "e21": 136.612, "e50": 136.22, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "US", "t": "GKOS", "n": "Glaukos Corporation", "d": "LONG", "st": "Pullback to Rising EMA / AVWAP", "c": 72, "e": 275.19, "sl": 273.449, "sp": 0.63, "t3": 280.412, "t5": 283.894, "cur": "USD", "sh": 63, "pv": 17336.97, "pu": 17336.97, "pp": 34.7, "ln": "美股可精確買入整股", "adr": 4.2, "rv": 0.71, "e9": 265.066, "e21": 257.944, "e50": 236.059, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "BIRK", "n": "Birkenstock Holding plc", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 72, "e": 26.935, "sl": 27.176, "sp": 0.89, "t3": 26.213, "t5": 25.731, "cur": "USD", "sh": 623, "pv": 16780.5, "pu": 16780.5, "pp": 33.6, "ln": "美股可精確買入整股", "adr": 5.0, "rv": 1.12, "e9": 27.041, "e21": 29.565, "e50": 32.054, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "US", "t": "QNT", "n": "Quantinuum Inc.", "d": "SHORT", "st": "Parabolic Blow-Off Short", "c": 72, "e": 66.98, "sl": 68.294, "sp": 1.96, "t3": 63.038, "t5": 60.41, "cur": "USD", "sh": 114, "pv": 7635.72, "pu": 7635.72, "pp": 15.3, "ln": "美股可精確買入整股", "adr": 12.34, "rv": 1.0, "e9": 57.801, "e21": 50.664, "e50": 45.837, "tf": "15m", "rg": "CHOPPY (QQQ:強勢 | SPY:震盪偏空 | IWM:震盪偏空)"}, {"m": "HK", "t": "0290.HK", "n": "國富量子", "d": "SHORT", "st": "Parabolic Blow-Off Short", "c": 72, "e": 2.86, "sl": 2.889, "sp": 1.03, "t3": 2.772, "t5": 2.713, "cur": "HKD", "sh": 40000, "pv": 114400.0, "pu": 14606.37, "pp": 29.2, "ln": "80 手 (每手 500 股，港交所真實每手)", "adr": 9.58, "rv": 0.91, "e9": 2.665, "e21": 2.445, "e50": 2.131, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "2526.HK", "n": "德適－Ｂ", "d": "SHORT", "st": "Weak Bounce into Declining EMA", "c": 72, "e": 57.9, "sl": 59.089, "sp": 2.05, "t3": 54.335, "t5": 51.958, "cur": "HKD", "sh": 950, "pv": 55005.0, "pu": 7022.93, "pp": 14.0, "ln": "19 手 (每手 50 股，港交所真實每手)", "adr": 16.63, "rv": 2.52, "e9": 60.311, "e21": 72.435, "e50": 126.495, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}, {"m": "HK", "t": "2525.HK", "n": "禾賽－Ｗ", "d": "SHORT", "st": "Parabolic Blow-Off Short", "c": 72, "e": 16.96, "sl": 17.146, "sp": 1.09, "t3": 16.403, "t5": 16.032, "cur": "HKD", "sh": 6300, "pv": 106847.99, "pu": 13642.14, "pp": 27.3, "ln": "63 手 (每手 100 股，港交所真實每手)", "adr": 6.02, "rv": 1.22, "e9": 15.022, "e21": 14.065, "e50": 13.973, "tf": "15m", "rg": "CHOPPY (^HSI:震盪偏空 | 2800.HK:震盪偏空 | 3033.HK:震盪偏空)"}];
+    const CURVE = [["2026-03-20", 50000, 0.0], ["2026-03-24", 48754, -8.4], ["2026-03-26", 47764, -15.22], ["2026-03-31", 46777, -22.17], ["2026-04-01", 46010, -27.68], ["2026-04-06", 46393, -24.9], ["2026-04-08", 46092, -27.06], ["2026-04-09", 45140, -34.01], ["2026-04-14", 44350, -39.88], ["2026-04-15", 44128, -41.53], ["2026-04-17", 45091, -34.27], ["2026-04-23", 45127, -33.96], ["2026-04-27", 44002, -42.36], ["2026-04-28", 44055, -41.93], ["2026-04-30", 42957, -50.33], ["2026-05-04", 42069, -57.28], ["2026-05-06", 41589, -61.1], ["2026-05-07", 40729, -68.05], ["2026-05-08", 39887, -75.0], ["2026-05-13", 39233, -80.5], ["2026-05-14", 38524, -86.57], ["2026-05-15", 38429, -87.37], ["2026-05-19", 39884, -74.81], ["2026-05-22", 39482, -78.17], ["2026-05-27", 39477, -78.19], ["2026-05-29", 38661, -85.14], ["2026-06-02", 39558, -77.45], ["2026-06-05", 39128, -81.07], ["2026-06-08", 41816, -58.59], ["2026-06-10", 43862, -42.13], ["2026-06-12", 43220, -47.02], ["2026-06-15", 45472, -29.77], ["2026-06-18", 44726, -35.27], ["2026-06-23", 43802, -42.22], ["2026-06-26", 44072, -40.12], ["2026-06-29", 44914, -33.78], ["2026-07-01", 46677, -20.85], ["2026-07-02", 49471, -1.34], ["2026-07-07", 50613, 6.43], ["2026-07-09", 51634, 13.17], ["2026-07-13", 51911, 14.99], ["2026-07-14", 51961, 15.37], ["2026-07-16", 51286, 11.03], ["2026-07-20", 50724, 7.38], ["2026-07-22", 50179, 3.79], ["2026-07-24", 50111, 3.38], ["2026-07-27", 49075, -3.57], ["2026-07-29", 48211, -9.47], ["2026-07-30", 48081, -10.34], ["2026-07-31", 48886, -4.72], ["2026-08-04", 48666, -6.2], ["2026-08-06", 47988, -10.86], ["2026-08-07", 47766, -12.39], ["2026-08-12", 46770, -19.4], ["2026-08-13", 46908, -18.39], ["2026-08-17", 46920, -18.27], ["2026-08-18", 47467, -14.37], ["2026-08-19", 47555, -13.72], ["2026-08-24", 46593, -20.52], ["2026-08-26", 45861, -25.79], ["2026-08-27", 46053, -24.34], ["2026-08-28", 44975, -32.23], ["2026-09-01", 45987, -24.59], ["2026-09-02", 45360, -29.15], ["2026-09-04", 45293, -29.62], ["2026-09-09", 45042, -31.45], ["2026-09-11", 44202, -37.72], ["2026-09-15", 44126, -38.28], ["2026-09-17", 43357, -44.12], ["2026-09-18", 44694, -33.92], ["2026-09-24", 44052, -38.73], ["2026-09-28", 43422, -43.52], ["2026-10-02", 43973, -39.26], ["2026-10-06", 44392, -36.04], ["2026-10-07", 45158, -30.23], ["2026-10-12", 46787, -18.35], ["2026-10-15", 46220, -22.4], ["2026-10-20", 45485, -27.73], ["2026-10-23", 45659, -26.37], ["2026-10-26", 44903, -31.92], ["2026-10-28", 45764, -25.51], ["2026-10-30", 45899, -24.46], ["2026-11-04", 47297, -14.27], ["2026-11-06", 47571, -12.31], ["2026-11-09", 47640, -11.8], ["2026-11-12", 50032, 4.69], ["2026-11-18", 49616, 1.93], ["2026-11-23", 49115, -1.44], ["2026-11-23", 49883, 3.79], ["2026-11-26", 50198, 5.96], ["2026-11-27", 52689, 22.24], ["2026-12-01", 55648, 40.6], ["2026-12-07", 58445, 57.35], ["2026-12-08", 57349, 51.05], ["2026-12-09", 58638, 58.58], ["2026-12-11", 58922, 60.21], ["2026-12-15", 59421, 63.12], ["2026-12-16", 59285, 62.37], ["2026-12-18", 59934, 66.06], ["2026-12-21", 62518, 80.42], ["2026-12-21", 68548, 111.36]];
+    const REVIEW = [{"m": "HK", "t": "6869.HK", "n": "長飛光纖光纜", "d": "SHORT", "e": 80.55, "cl": 78.0, "strict_r": 2.18, "mtm_r": 2.18, "best_r": 2.52, "status": "OPEN", "hit_3r": false}, {"m": "HK", "t": "2475.HK", "n": "立訊精密", "d": "SHORT", "e": 44.46, "cl": 43.46, "strict_r": 2.14, "mtm_r": 2.14, "best_r": 3.21, "status": "OPEN", "hit_3r": true}, {"m": "HK", "t": "0992.HK", "n": "聯想集團", "d": "SHORT", "e": 18.44, "cl": 18.11, "strict_r": 1.51, "mtm_r": 1.51, "best_r": 1.93, "status": "OPEN", "hit_3r": false}, {"m": "HK", "t": "1211.HK", "n": "比亞迪股份", "d": "SHORT", "e": 56.25, "cl": 56.15, "strict_r": 0.35, "mtm_r": 0.35, "best_r": 1.05, "status": "OPEN", "hit_3r": false}, {"m": "HK", "t": "3690.HK", "n": "美團－Ｗ", "d": "SHORT", "e": 68.55, "cl": 68.35, "strict_r": 0.22, "mtm_r": 0.22, "best_r": 0.34, "status": "OPEN", "hit_3r": false}, {"m": "HK", "t": "2899.HK", "n": "紫金礦業", "d": "SHORT", "e": 24.68, "cl": 24.62, "strict_r": 0.15, "mtm_r": 0.15, "best_r": 0.41, "status": "OPEN", "hit_3r": false}, {"m": "HK", "t": "2018.HK", "n": "瑞聲科技", "d": "LONG", "e": 36.56, "cl": 36.1, "strict_r": -0.46, "mtm_r": -0.46, "best_r": -0.2, "status": "OPEN", "hit_3r": false}, {"m": "HK", "t": "2313.HK", "n": "申洲國際", "d": "LONG", "e": 43.34, "cl": 43.18, "strict_r": -0.65, "mtm_r": -0.65, "best_r": 0.24, "status": "OPEN", "hit_3r": false}, {"m": "HK", "t": "2097.HK", "n": "蜜雪集團", "d": "LONG", "e": 189.5, "cl": 188.5, "strict_r": -1.0, "mtm_r": -0.56, "best_r": 0.28, "status": "STOP", "hit_3r": false}, {"m": "HK", "t": "1392.HK", "n": "海清智元", "d": "LONG", "e": 7.68, "cl": 6.02, "strict_r": -1.0, "mtm_r": -8.49, "best_r": -0.64, "status": "STOP", "hit_3r": false}, {"m": "US", "t": "LRCX", "n": "Lam Research", "d": "SHORT", "e": 188.25, "cl": 180.08, "strict_r": 2.39, "mtm_r": 2.39, "best_r": 3.75, "status": "OPEN", "hit_3r": true}, {"m": "US", "t": "AMAT", "n": "Applied Materials", "d": "SHORT", "e": 312.64, "cl": 299.94, "strict_r": 2.14, "mtm_r": 2.14, "best_r": 3.38, "status": "OPEN", "hit_3r": true}, {"m": "US", "t": "MRNA", "n": "Moderna, Inc.", "d": "LONG", "e": 245.49, "cl": 249.31, "strict_r": 1.32, "mtm_r": 1.32, "best_r": 4.2, "status": "OPEN", "hit_3r": true}, {"m": "US", "t": "NOW", "n": "ServiceNow, Inc.", "d": "SHORT", "e": 78.56, "cl": 78.9, "strict_r": -0.68, "mtm_r": -0.68, "best_r": 2.14, "status": "OPEN", "hit_3r": false}, {"m": "US", "t": "CRM", "n": "Salesforce, Inc.", "d": "SHORT", "e": 155.33, "cl": 154.69, "strict_r": -1.0, "mtm_r": 0.72, "best_r": 2.95, "status": "STOP", "hit_3r": false}, {"m": "US", "t": "ULTA", "n": "Ulta Beauty, Inc.", "d": "SHORT", "e": 611.09, "cl": 610.84, "strict_r": -1.0, "mtm_r": 0.07, "best_r": 1.86, "status": "STOP", "hit_3r": false}, {"m": "US", "t": "RKT", "n": "Rocket Companies", "d": "LONG", "e": 15.89, "cl": 15.68, "strict_r": -1.0, "mtm_r": -1.55, "best_r": -0.25, "status": "STOP", "hit_3r": false}, {"m": "US", "t": "BTSG", "n": "BrightSpring Health", "d": "LONG", "e": 69.71, "cl": 67.61, "strict_r": -1.0, "mtm_r": -1.83, "best_r": 0.47, "status": "STOP", "hit_3r": false}, {"m": "US", "t": "MSTR", "n": "Strategy Inc", "d": "SHORT", "e": 57.84, "cl": 61.51, "strict_r": -1.0, "mtm_r": -10.43, "best_r": 2.07, "status": "STOP", "hit_3r": false}];
+    const AUTOPSY = {};
+    let state = { market: 'ALL', dir: 'ALL', revFilter: 'ALL', selected: SIGNALS[0] || null };
+
+    function switchTab(tab) {
+      ['signals', 'review', 'backtest', 'calc'].forEach(t => {
+        document.getElementById('panel-' + t).classList.toggle('hidden', t !== tab);
+        const btn = document.getElementById('tab-' + t);
+        btn.className = t === tab
+          ? 'tab-btn px-4 py-2 rounded-lg text-sm font-medium bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'tab-btn px-4 py-2 rounded-lg text-sm font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)]';
+      });
+      if (tab === 'review') renderReview();
+      if (tab === 'backtest') drawEquityChart();
+      if (tab === 'autopsy') renderAutopsy();
+      if (tab === 'calc') calcPos();
+    }
+
+    function renderAutopsy() {
+      const root = document.getElementById('autopsy-root');
+      if (!root) return;
+      if (!AUTOPSY || !AUTOPSY.holding_buckets) {
+        root.innerHTML = '<div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 text-xs text-[var(--muted-foreground)]">暫無帳戶體檢數據</div>';
+        return;
+      }
+      const s = AUTOPSY.summary;
+      const fmt = v => (v >= 0 ? '+' : '') + Math.round(v).toLocaleString();
+      const cls = v => v >= 0 ? 'text-[var(--success)] font-semibold' : 'text-[var(--error)] font-semibold';
+      const bucketsHtml = AUTOPSY.holding_buckets.map(b => `
+        <tr class="hover:bg-[var(--background)]">
+          <td class="py-2 px-3 font-medium">${b.label}</td>
+          <td class="py-2 px-2 text-right font-mono">${b.hk_n}</td>
+          <td class="py-2 px-2 text-right font-mono">${b.hk_wr}%</td>
+          <td class="py-2 px-2 text-right font-mono ${cls(b.hk_net)}">HKD ${fmt(b.hk_net)}</td>
+          <td class="py-2 px-2 text-right font-mono">${b.us_n}</td>
+          <td class="py-2 px-2 text-right font-mono">${b.us_wr}%</td>
+          <td class="py-2 px-3 text-right font-mono ${cls(b.us_net)}">USD ${fmt(b.us_net)}</td>
+        </tr>`).join('');
+      const maxHkAbs = Math.max(...AUTOPSY.monthly_hk.map(x => Math.abs(x.net)), 1);
+      const hkMonthsHtml = AUTOPSY.monthly_hk.map(x => {
+        const pct = Math.max(4, Math.round(Math.abs(x.net) / maxHkAbs * 100));
+        const barCls = x.net >= 0 ? 'bg-[var(--success)]' : 'bg-[var(--error)]';
+        return `<div class="space-y-1 text-xs">
+          <div class="flex justify-between font-mono"><span>${x.m} (${x.n}筆 / 勝${x.wr}%)</span><span class="${cls(x.net)}">HKD ${fmt(x.net)}</span></div>
+          <div class="h-2 bg-[var(--background)] rounded overflow-hidden"><div style="width:${pct}%" class="h-full ${barCls}"></div></div>
+        </div>`;
+      }).join('');
+      root.innerHTML = `
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3"><div class="text-[var(--muted-foreground)]">港股淨盈虧</div><div class="text-lg font-bold tabular-nums mt-1 text-[var(--success)]">+$${Math.round(s.hk_net).toLocaleString()}</div></div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3"><div class="text-[var(--muted-foreground)]">美股淨盈虧(拆股修正)</div><div class="text-lg font-bold tabular-nums mt-1 text-[var(--error)]">-$${Math.abs(Math.round(s.us_net_adj)).toLocaleString()}</div></div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3"><div class="text-[var(--muted-foreground)]">總手續費(約HKD)</div><div class="text-lg font-bold tabular-nums mt-1 text-[var(--error)]">$${s.total_fee_hkd_est.toLocaleString()}</div></div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3"><div class="text-[var(--muted-foreground)]">掛止損單比例</div><div class="text-lg font-bold tabular-nums mt-1">${AUTOPSY.stop_order_pct}%</div></div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3"><div class="text-[var(--muted-foreground)]">港股盈虧比</div><div class="text-lg font-bold tabular-nums mt-1 text-[var(--success)]">${s.hk_payoff}</div></div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3"><div class="text-[var(--muted-foreground)]">過度交易日(≥15筆)</div><div class="text-lg font-bold tabular-nums mt-1 text-[var(--warning)]">${AUTOPSY.overtrading_days} 日</div></div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
+          <div class="p-3 sm:p-4 border-b border-[var(--border)] text-xs flex flex-wrap justify-between gap-2">
+            <span class="font-semibold">持倉時間 vs 盈虧拆解（關鍵發現：&lt;3日短炒係最大出血口！）</span>
+            <span class="text-[var(--muted-foreground)]">${AUTOPSY.note}</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs">
+              <thead class="bg-[var(--sidebar)] text-[var(--muted-foreground)] border-b border-[var(--border)]">
+                <tr><th class="text-left py-2 px-3">持倉時間</th><th class="text-right py-2 px-2">港股筆數</th><th class="text-right py-2 px-2">港股勝率</th><th class="text-right py-2 px-2">港股淨盈虧</th><th class="text-right py-2 px-2">美股筆數</th><th class="text-right py-2 px-2">美股勝率</th><th class="text-right py-2 px-3">美股淨盈虧</th></tr>
+              </thead>
+              <tbody class="divide-y divide-[var(--border)]">${bucketsHtml}</tbody>
+            </table>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5">
+            <h3 class="text-sm font-semibold">港股每月淨盈虧（注意 7 月 / 9 月失控回撤）</h3>
+            ${hkMonthsHtml}
+          </div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 text-xs">
+            <h3 class="text-sm font-semibold">3 條即刻見效嘅紀律處方</h3>
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong>1. 每日新單上限 2–3 筆</strong><br/>連輸 3 筆或單週回撤 &gt; 2% 強制減半倉並停手 2 日，杜絕 7/9 單日 36 筆嘅報復性交易。</div>
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong>2. 停止低質素港股短炒</strong><br/>港股平均每筆費用 HKD $60.67，食走 60.3% 毛利；港股只做高確定性波段或弱反彈 SHORT。</div>
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong>3. 100% 成交即掛硬止蝕，嚴禁溝貨</strong><br/>切斷類似鍋圈（02517）溝貨死扛 -42.85% 嘅致命大虧損。</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function setReviewFilter(f) {
+      state.revFilter = f;
+      document.querySelectorAll('.rf-btn').forEach(b => {
+        const active = b.getAttribute('data-rf') === f;
+        b.className = active
+          ? 'rf-btn px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'rf-btn px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)]';
+      });
+      renderReview();
+    }
+
+    function renderReview() {
+      const tbody = document.getElementById('review-tbody');
+      if (!tbody) return;
+      const list = REVIEW.filter(x => {
+        if (state.revFilter === 'HK') return x.m === 'HK';
+        if (state.revFilter === 'US') return x.m === 'US';
+        if (state.revFilter === '3R') return x.hit_3r;
+        if (state.revFilter === 'STOP') return x.status === 'STOP';
+        return true;
+      });
+      tbody.innerHTML = list.map(x => {
+        const r = Number(x.strict_r);
+        const rCls = r >= 0 ? 'text-[var(--success)] font-bold' : 'text-[var(--error)] font-bold';
+        const dirBadge = x.d === 'LONG'
+          ? `<span class="px-1.5 py-0.5 rounded bg-[var(--background)] border border-[var(--success)] text-[var(--success)] font-medium">LONG</span>`
+          : `<span class="px-1.5 py-0.5 rounded bg-[var(--background)] border border-[var(--error)] text-[var(--error)] font-medium">SHORT</span>`;
+        const pct = Math.min(100, Math.abs(r) / 3.0 * 100).toFixed(0);
+        const bar = r >= 0
+          ? `<div class="flex items-center"><div class="w-1/3 flex justify-end"></div><div class="w-2/3 h-2.5 bg-[var(--background)] rounded-r overflow-hidden"><div style="width:${Math.min(100, r/2.5*100).toFixed(0)}%" class="h-full bg-[var(--success)]"></div></div></div>`
+          : `<div class="flex items-center"><div class="w-1/3 h-2.5 bg-[var(--background)] rounded-l overflow-hidden flex justify-end"><div style="width:${pct}%" class="h-full bg-[var(--error)]"></div></div><div class="w-2/3"></div></div>`;
+        let stText = x.status === 'STOP' ? '<span class="text-[var(--error)] font-semibold">STOP (-1R)</span>' : '<span class="text-[var(--muted-foreground)]">OPEN</span>';
+        if (x.hit_3r) stText = '<span class="text-[var(--success)] font-semibold">OPEN [3R+]</span>';
+        if (x.status === 'STOP' && x.mtm_r < -2.0) stText += ` <span class="text-[var(--error)]">(避蝕 ${x.mtm_r.toFixed(1)}R)</span>`;
+        return `<tr class="hover:bg-[var(--background)]">
+          <td class="px-3 py-2.5"><div class="font-semibold">${x.t}</div><div class="text-[var(--muted-foreground)]">${x.n}</div></td>
+          <td class="px-2 py-2.5">${dirBadge}</td>
+          <td class="text-right px-2 py-2.5 font-mono tabular-nums">${x.e.toFixed(2)} → ${x.cl.toFixed(2)}</td>
+          <td class="text-right px-2 py-2.5 font-mono tabular-nums ${rCls}">${r >= 0 ? '+' : ''}${r.toFixed(2)}R</td>
+          <td class="px-2 py-2.5">${bar}</td>
+          <td class="text-right px-2 py-2.5 font-mono tabular-nums">${x.best_r >= 0 ? '+' : ''}${x.best_r.toFixed(2)}R</td>
+          <td class="text-right px-3 py-2.5 font-mono tabular-nums">${stText}</td>
+        </tr>`;
+      }).join('');
+    }
+
+    function setFilter(key, val) {
+      state[key] = val;
+      const cls = key === 'market' ? '.mkt-btn' : '.dir-btn';
+      const attr = key === 'market' ? 'data-mkt' : 'data-dir';
+      document.querySelectorAll(cls).forEach(b => {
+        const active = b.getAttribute(attr) === val;
+        b.className = (key === 'market' ? 'mkt-btn' : 'dir-btn') + ' px-3 py-1.5 ' +
+          (active ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--card)] text-[var(--foreground)]');
+      });
+      renderSignals();
+    }
+
+    function renderSignals() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const sortBy = document.getElementById('sort-select').value;
+      let list = SIGNALS.filter(s => {
+        if (state.market !== 'ALL' && s.m !== state.market) return false;
+        if (state.dir !== 'ALL' && s.d !== state.dir) return false;
+        if (q && !(s.t.toLowerCase().includes(q) || s.n.toLowerCase().includes(q))) return false;
+        return true;
+      });
+      list.sort((a, b) => sortBy === 'stop' ? a.sp - b.sp : sortBy === 'adr' ? b.adr - a.adr : sortBy === 'pos' ? b.pp - a.pp : b.c - a.c);
+      const longs = list.filter(s => s.d === 'LONG').length;
+      const avgStop = list.length ? (list.reduce((a, s) => a + s.sp, 0) / list.length).toFixed(2) : '0.00';
+      document.getElementById('kpi-count').textContent = list.length;
+      document.getElementById('kpi-split').innerHTML = `<span class="text-[var(--success)]">${longs}</span> / <span class="text-[var(--error)]">${list.length - longs}</span>`;
+      document.getElementById('kpi-stop').textContent = `${avgStop}%`;
+      document.getElementById('signals-tbody').innerHTML = list.map(s => {
+        const isSel = state.selected && state.selected.t === s.t;
+        const badge = s.d === 'LONG'
+          ? `<span class="px-1.5 py-0.5 rounded bg-[var(--background)] border border-[var(--success)] text-[var(--success)] font-medium">LONG</span>`
+          : `<span class="px-1.5 py-0.5 rounded bg-[var(--background)] border border-[var(--error)] text-[var(--error)] font-medium">SHORT</span>`;
+        return `<tr onclick="selectTicker('${s.t}')" class="cursor-pointer hover:bg-[var(--background)] ${isSel ? 'bg-[var(--background)]' : ''}">
+          <td class="px-3 py-2.5"><div class="font-semibold">${s.t}</div><div class="text-[var(--muted-foreground)] truncate max-w-[140px]">${s.n}</div></td>
+          <td class="px-2 py-2.5">${badge}</td>
+          <td class="text-right px-2 py-2.5 font-mono tabular-nums font-semibold">${s.c}</td>
+          <td class="text-right px-2 py-2.5 font-mono tabular-nums">${s.cur} ${s.e.toFixed(2)}</td>
+          <td class="text-right px-2 py-2.5 font-mono tabular-nums text-[var(--error)]">${s.sl.toFixed(2)} <span class="text-[var(--muted-foreground)]">(-${s.sp}%)</span></td>
+          <td class="text-right px-2 py-2.5 font-mono tabular-nums">${s.sh.toLocaleString()}</td>
+          <td class="text-right px-3 py-2.5 font-mono tabular-nums">${s.pp.toFixed(1)}%</td>
+        </tr>`;
+      }).join('');
+    }
+
+    function selectTicker(t) {
+      const s = SIGNALS.find(x => x.t === t);
+      if (!s) return;
+      state.selected = s;
+      renderSignals();
+      const isLong = s.d === 'LONG';
+      document.getElementById('detail-panel').innerHTML = `
+        <div class="flex items-start justify-between gap-2 pb-3 border-b border-[var(--border)]">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-lg font-bold">${s.t}</span>
+              <span class="text-xs px-2 py-0.5 rounded-full border ${isLong ? 'border-[var(--success)] text-[var(--success)]' : 'border-[var(--error)] text-[var(--error)]'} font-semibold">${s.d}</span>
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">${s.n} ｜ ${s.st} (${s.tf})</div>
+          </div>
+          <div class="text-right"><div class="text-xs text-[var(--muted-foreground)]">評分</div><div class="text-xl font-bold font-mono">${s.c}/100</div></div>
+        </div>
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">入場價</div><div class="text-sm font-bold font-mono mt-0.5">${s.cur} ${s.e.toFixed(2)}</div></div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">止蝕價 (-${s.sp}%)</div><div class="text-sm font-bold font-mono text-[var(--error)] mt-0.5">${s.cur} ${s.sl.toFixed(2)}</div></div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">3R 減倉價 (賣15%)</div><div class="text-sm font-bold font-mono text-[var(--success)] mt-0.5">${s.cur} ${s.t3.toFixed(2)}</div></div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><div class="text-[var(--muted-foreground)]">5R 減倉價 (賣15%)</div><div class="text-sm font-bold font-mono text-[var(--success)] mt-0.5">${s.cur} ${s.t5.toFixed(2)}</div></div>
+        </div>
+        <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs space-y-1">
+          <div class="font-semibold">建議入場部位（鎖定風險 USD $150）</div>
+          <div>股數：<span class="font-mono font-bold">${s.sh.toLocaleString()} 股</span>（${s.ln}）</div>
+          <div>金額：<span class="font-mono">${s.cur} ${Math.round(s.pv).toLocaleString()}</span> ｜ 佔本金 <span class="font-mono font-semibold">${s.pp.toFixed(1)}%</span></div>
+          <div>均線：<span class="font-mono">9EMA ${s.e9.toFixed(2)} / 21EMA ${s.e21.toFixed(2)} / 50EMA ${s.e50.toFixed(2)}</span></div>
+          <div>ADR：<span class="font-mono">${s.adr}%</span> ｜ 相對量能：<span class="font-mono">${s.rv}x</span></div>
+        </div>
+        <button onclick="copyWA('${s.t}')" class="w-full py-2 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90">一鍵複製 WhatsApp 通知文字</button>
+      `;
+    }
+
+    function copyWA(t) {
+      const s = SIGNALS.find(x => x.t === t);
+      if (!s) return;
+      const txt = `🚨 Martin Luk 訊號 [${s.m === 'US' ? '美股' : '港股'}]\n${s.t} (${s.n})\n方向: ${s.d} | 評分: ${s.c}/100\n入場價: ${s.cur} ${s.e.toFixed(2)}\n止蝕價: ${s.cur} ${s.sl.toFixed(2)} (-${s.sp}%)\n入場部位: ${s.sh.toLocaleString()} 股 (${s.ln}, 佔本金 ${s.pp}%)\n減倉目標: 3R ${s.cur} ${s.t3.toFixed(2)} | 5R ${s.cur} ${s.t5.toFixed(2)}`;
+      navigator.clipboard.writeText(txt).then(() => alert('已複製 ' + s.t + ' 嘅 WhatsApp 通知內容！'));
+    }
+
+    function drawEquityChart() {
+      const el = document.getElementById('equity-chart');
+      if (!CURVE.length) { el.innerHTML = '<p class="text-xs text-[var(--muted-foreground)]">暫無回測曲線數據</p>'; return; }
+      const W = 760, H = 240, P = 38;
+      const vals = CURVE.map(p => p[1]);
+      const minV = Math.min(...vals) * 0.96, maxV = Math.max(...vals) * 1.03;
+      const x = i => P + (i / Math.max(1, CURVE.length - 1)) * (W - P * 1.5);
+      const y = v => H - P - ((v - minV) / Math.max(1, maxV - minV)) * (H - P * 1.5);
+      const pts = CURVE.map((p, i) => `${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(' ');
+      const y50 = y(50000).toFixed(1);
+      el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" class="w-full h-auto">
+        <line x1="${P}" y1="${y50}" x2="${W - 18}" y2="${y50}" stroke="var(--border)" stroke-dasharray="4 4" />
+        <text x="6" y="${Number(y50) + 4}" font-size="12" fill="var(--muted-foreground)">$50k</text>
+        <text x="6" y="${y(maxV) + 12}" font-size="12" fill="var(--muted-foreground)">$${Math.round(maxV/1000)}k</text>
+        <text x="6" y="${y(minV)}" font-size="12" fill="var(--muted-foreground)">$${Math.round(minV/1000)}k</text>
+        <polyline fill="none" stroke="var(--primary)" stroke-width="2.5" points="${pts}" />
+        ${CURVE.map((p, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(p[1]).toFixed(1)}" r="4" fill="transparent" class="hover:fill-[var(--primary)] cursor-pointer" onmouseenter="document.getElementById('bt-hover').textContent='${p[0]} ｜ $${p[1].toLocaleString()} ｜ ${p[2] >= 0 ? '+' : ''}${p[2]}R'"></circle>`).join('')}
+        <text x="${P}" y="${H - 8}" font-size="12" fill="var(--muted-foreground)">${CURVE[0][0]}</text>
+        <text x="${W - 95}" y="${H - 8}" font-size="12" fill="var(--muted-foreground)">${CURVE[CURVE.length-1][0]}</text>
+      </svg>`;
+    }
+
+    function calcPos() {
+      const eq = Number(document.getElementById('c-eq').value) || 0;
+      const riskPct = Number(document.getElementById('c-risk').value) || 0;
+      const mkt = document.getElementById('c-mkt').value;
+      const lot = Math.max(1, Number(document.getElementById('c-lot').value) || 1);
+      const entry = Number(document.getElementById('c-entry').value) || 0;
+      const stop = Number(document.getElementById('c-stop').value) || 0;
+      const fx = mkt === 'HK' ? 7.83 : 1;
+      const cur = mkt === 'HK' ? 'HKD' : 'USD';
+      const dist = Math.abs(entry - stop);
+      const out = document.getElementById('calc-out');
+      if (entry <= 0 || dist <= 0) { out.innerHTML = '<div class="col-span-4 text-[var(--muted-foreground)]">請輸入有效入場價同止蝕價</div>'; return; }
+      const riskUsd = eq * riskPct / 100;
+      const stopPct = dist / entry * 100;
+      const rawPos = Math.min((riskUsd * fx) / (stopPct / 100), eq * fx * 0.35);
+      const shares = Math.floor(Math.floor(rawPos / entry) / lot) * lot;
+      const valLocal = shares * entry;
+      const pctEq = valLocal / (eq * fx) * 100;
+      out.innerHTML = `
+        <div><div class="text-[var(--muted-foreground)]">止蝕距離</div><div class="text-base font-bold font-mono text-[var(--error)]">${stopPct.toFixed(2)}%</div></div>
+        <div><div class="text-[var(--muted-foreground)]">單筆風險</div><div class="text-base font-bold font-mono">USD $${riskUsd.toFixed(0)}</div></div>
+        <div><div class="text-[var(--muted-foreground)]">建議股數</div><div class="text-base font-bold font-mono">${shares.toLocaleString()} 股</div></div>
+        <div><div class="text-[var(--muted-foreground)]">部位金額 / 佔比</div><div class="text-base font-bold font-mono">${cur} ${Math.round(valLocal).toLocaleString()} (${pctEq.toFixed(1)}%)</div></div>
+      `;
+    }
+
+    renderSignals();
+    if (SIGNALS.length) selectTicker(SIGNALS[0].t);
+  </script>
+</body>
+</html>
