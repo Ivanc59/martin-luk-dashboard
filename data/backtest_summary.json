@@ -1,0 +1,997 @@
+{
+  "generated_at": "2026-12-22 04:30:22",
+  "period": "1y daily (2-part exit: 15% trim @ 3R + 85% 9EMA close trail)",
+  "risk_per_trade_pct": 0.3,
+  "total_trades": 799,
+  "win_rate_pct": 31.4,
+  "total_r": 111.36,
+  "avg_r": 0.14,
+  "avg_win_r": 2.59,
+  "avg_loss_r": -0.99,
+  "profit_factor": 1.21,
+  "max_drawdown_pct": -23.6,
+  "final_equity_usd": 68547.87,
+  "net_return_pct": 37.1,
+  "by_market": {
+    "US": {
+      "count": 545,
+      "win_rate_pct": 31.9,
+      "total_r": 70.45,
+      "avg_r": 0.13
+    },
+    "HK": {
+      "count": 254,
+      "win_rate_pct": 30.3,
+      "total_r": 40.91,
+      "avg_r": 0.16
+    }
+  },
+  "by_setup": [
+    {
+      "setup_type": "Weak Bounce Short",
+      "count": 479,
+      "win_rate_pct": 33.6,
+      "total_r": 109.77,
+      "avg_r": 0.23,
+      "profit_factor": 1.35
+    },
+    {
+      "setup_type": "Pullback to Rising EMA",
+      "count": 293,
+      "win_rate_pct": 28.7,
+      "total_r": 15.92,
+      "avg_r": 0.05,
+      "profit_factor": 1.08
+    },
+    {
+      "setup_type": "Parabolic Blow-Off Short",
+      "count": 13,
+      "win_rate_pct": 15.4,
+      "total_r": -6.37,
+      "avg_r": -0.49,
+      "profit_factor": 0.4
+    },
+    {
+      "setup_type": "Episodic Pivot (Gap-Up)",
+      "count": 14,
+      "win_rate_pct": 28.6,
+      "total_r": -7.96,
+      "avg_r": -0.57,
+      "profit_factor": 0.24
+    }
+  ],
+  "equity_curve": [
+    {
+      "date": "2026-03-20",
+      "equity": 50000.0,
+      "cum_r": 0.0
+    },
+    {
+      "date": "2026-03-24",
+      "equity": 48753.8,
+      "cum_r": -8.4
+    },
+    {
+      "date": "2026-03-26",
+      "equity": 47764.48,
+      "cum_r": -15.22
+    },
+    {
+      "date": "2026-03-31",
+      "equity": 46777.23,
+      "cum_r": -22.17
+    },
+    {
+      "date": "2026-04-01",
+      "equity": 46009.65,
+      "cum_r": -27.68
+    },
+    {
+      "date": "2026-04-06",
+      "equity": 46393.33,
+      "cum_r": -24.9
+    },
+    {
+      "date": "2026-04-08",
+      "equity": 46092.2,
+      "cum_r": -27.06
+    },
+    {
+      "date": "2026-04-09",
+      "equity": 45139.52,
+      "cum_r": -34.01
+    },
+    {
+      "date": "2026-04-14",
+      "equity": 44349.83,
+      "cum_r": -39.88
+    },
+    {
+      "date": "2026-04-15",
+      "equity": 44128.28,
+      "cum_r": -41.53
+    },
+    {
+      "date": "2026-04-17",
+      "equity": 45090.69,
+      "cum_r": -34.27
+    },
+    {
+      "date": "2026-04-23",
+      "equity": 45126.87,
+      "cum_r": -33.96
+    },
+    {
+      "date": "2026-04-27",
+      "equity": 44002.13,
+      "cum_r": -42.36
+    },
+    {
+      "date": "2026-04-28",
+      "equity": 44055.01,
+      "cum_r": -41.93
+    },
+    {
+      "date": "2026-04-30",
+      "equity": 42956.99,
+      "cum_r": -50.33
+    },
+    {
+      "date": "2026-05-04",
+      "equity": 42069.12,
+      "cum_r": -57.28
+    },
+    {
+      "date": "2026-05-06",
+      "equity": 41588.82,
+      "cum_r": -61.1
+    },
+    {
+      "date": "2026-05-07",
+      "equity": 40729.22,
+      "cum_r": -68.05
+    },
+    {
+      "date": "2026-05-08",
+      "equity": 39887.39,
+      "cum_r": -75.0
+    },
+    {
+      "date": "2026-05-13",
+      "equity": 39233.43,
+      "cum_r": -80.5
+    },
+    {
+      "date": "2026-05-14",
+      "equity": 38524.27,
+      "cum_r": -86.57
+    },
+    {
+      "date": "2026-05-15",
+      "equity": 38428.94,
+      "cum_r": -87.37
+    },
+    {
+      "date": "2026-05-19",
+      "equity": 39883.91,
+      "cum_r": -74.81
+    },
+    {
+      "date": "2026-05-22",
+      "equity": 39481.59,
+      "cum_r": -78.17
+    },
+    {
+      "date": "2026-05-27",
+      "equity": 39477.22,
+      "cum_r": -78.19
+    },
+    {
+      "date": "2026-05-29",
+      "equity": 38661.27,
+      "cum_r": -85.14
+    },
+    {
+      "date": "2026-06-02",
+      "equity": 39557.59,
+      "cum_r": -77.45
+    },
+    {
+      "date": "2026-06-05",
+      "equity": 39128.33,
+      "cum_r": -81.07
+    },
+    {
+      "date": "2026-06-08",
+      "equity": 41816.08,
+      "cum_r": -58.59
+    },
+    {
+      "date": "2026-06-10",
+      "equity": 43862.12,
+      "cum_r": -42.13
+    },
+    {
+      "date": "2026-06-12",
+      "equity": 43220.08,
+      "cum_r": -47.02
+    },
+    {
+      "date": "2026-06-15",
+      "equity": 45471.63,
+      "cum_r": -29.77
+    },
+    {
+      "date": "2026-06-18",
+      "equity": 44726.1,
+      "cum_r": -35.27
+    },
+    {
+      "date": "2026-06-23",
+      "equity": 43801.66,
+      "cum_r": -42.22
+    },
+    {
+      "date": "2026-06-26",
+      "equity": 44072.45,
+      "cum_r": -40.12
+    },
+    {
+      "date": "2026-06-29",
+      "equity": 44913.98,
+      "cum_r": -33.78
+    },
+    {
+      "date": "2026-07-01",
+      "equity": 46676.64,
+      "cum_r": -20.85
+    },
+    {
+      "date": "2026-07-02",
+      "equity": 49471.4,
+      "cum_r": -1.34
+    },
+    {
+      "date": "2026-07-07",
+      "equity": 50612.84,
+      "cum_r": 6.43
+    },
+    {
+      "date": "2026-07-09",
+      "equity": 51633.95,
+      "cum_r": 13.17
+    },
+    {
+      "date": "2026-07-13",
+      "equity": 51911.24,
+      "cum_r": 14.99
+    },
+    {
+      "date": "2026-07-14",
+      "equity": 51960.65,
+      "cum_r": 15.37
+    },
+    {
+      "date": "2026-07-16",
+      "equity": 51286.38,
+      "cum_r": 11.03
+    },
+    {
+      "date": "2026-07-20",
+      "equity": 50724.2,
+      "cum_r": 7.38
+    },
+    {
+      "date": "2026-07-22",
+      "equity": 50178.51,
+      "cum_r": 3.79
+    },
+    {
+      "date": "2026-07-24",
+      "equity": 50110.72,
+      "cum_r": 3.38
+    },
+    {
+      "date": "2026-07-27",
+      "equity": 49074.99,
+      "cum_r": -3.57
+    },
+    {
+      "date": "2026-07-29",
+      "equity": 48211.39,
+      "cum_r": -9.47
+    },
+    {
+      "date": "2026-07-30",
+      "equity": 48081.0,
+      "cum_r": -10.34
+    },
+    {
+      "date": "2026-07-31",
+      "equity": 48886.11,
+      "cum_r": -4.72
+    },
+    {
+      "date": "2026-08-04",
+      "equity": 48666.16,
+      "cum_r": -6.2
+    },
+    {
+      "date": "2026-08-06",
+      "equity": 47987.86,
+      "cum_r": -10.86
+    },
+    {
+      "date": "2026-08-07",
+      "equity": 47766.43,
+      "cum_r": -12.39
+    },
+    {
+      "date": "2026-08-12",
+      "equity": 46770.0,
+      "cum_r": -19.4
+    },
+    {
+      "date": "2026-08-13",
+      "equity": 46907.74,
+      "cum_r": -18.39
+    },
+    {
+      "date": "2026-08-17",
+      "equity": 46920.27,
+      "cum_r": -18.27
+    },
+    {
+      "date": "2026-08-18",
+      "equity": 47467.34,
+      "cum_r": -14.37
+    },
+    {
+      "date": "2026-08-19",
+      "equity": 47554.83,
+      "cum_r": -13.72
+    },
+    {
+      "date": "2026-08-24",
+      "equity": 46593.32,
+      "cum_r": -20.52
+    },
+    {
+      "date": "2026-08-26",
+      "equity": 45861.12,
+      "cum_r": -25.79
+    },
+    {
+      "date": "2026-08-27",
+      "equity": 46053.35,
+      "cum_r": -24.34
+    },
+    {
+      "date": "2026-08-28",
+      "equity": 44974.89,
+      "cum_r": -32.23
+    },
+    {
+      "date": "2026-09-01",
+      "equity": 45987.31,
+      "cum_r": -24.59
+    },
+    {
+      "date": "2026-09-02",
+      "equity": 45360.28,
+      "cum_r": -29.15
+    },
+    {
+      "date": "2026-09-04",
+      "equity": 45292.75,
+      "cum_r": -29.62
+    },
+    {
+      "date": "2026-09-09",
+      "equity": 45042.29,
+      "cum_r": -31.45
+    },
+    {
+      "date": "2026-09-11",
+      "equity": 44202.03,
+      "cum_r": -37.72
+    },
+    {
+      "date": "2026-09-15",
+      "equity": 44125.57,
+      "cum_r": -38.28
+    },
+    {
+      "date": "2026-09-17",
+      "equity": 43357.12,
+      "cum_r": -44.12
+    },
+    {
+      "date": "2026-09-18",
+      "equity": 44693.57,
+      "cum_r": -33.92
+    },
+    {
+      "date": "2026-09-24",
+      "equity": 44051.99,
+      "cum_r": -38.73
+    },
+    {
+      "date": "2026-09-28",
+      "equity": 43422.12,
+      "cum_r": -43.52
+    },
+    {
+      "date": "2026-10-02",
+      "equity": 43973.25,
+      "cum_r": -39.26
+    },
+    {
+      "date": "2026-10-06",
+      "equity": 44392.05,
+      "cum_r": -36.04
+    },
+    {
+      "date": "2026-10-07",
+      "equity": 45157.54,
+      "cum_r": -30.23
+    },
+    {
+      "date": "2026-10-12",
+      "equity": 46786.52,
+      "cum_r": -18.35
+    },
+    {
+      "date": "2026-10-15",
+      "equity": 46220.25,
+      "cum_r": -22.4
+    },
+    {
+      "date": "2026-10-20",
+      "equity": 45485.1,
+      "cum_r": -27.73
+    },
+    {
+      "date": "2026-10-23",
+      "equity": 45658.99,
+      "cum_r": -26.37
+    },
+    {
+      "date": "2026-10-26",
+      "equity": 44903.22,
+      "cum_r": -31.92
+    },
+    {
+      "date": "2026-10-28",
+      "equity": 45763.52,
+      "cum_r": -25.51
+    },
+    {
+      "date": "2026-10-30",
+      "equity": 45899.03,
+      "cum_r": -24.46
+    },
+    {
+      "date": "2026-11-04",
+      "equity": 47297.24,
+      "cum_r": -14.27
+    },
+    {
+      "date": "2026-11-06",
+      "equity": 47571.13,
+      "cum_r": -12.31
+    },
+    {
+      "date": "2026-11-09",
+      "equity": 47640.15,
+      "cum_r": -11.8
+    },
+    {
+      "date": "2026-11-12",
+      "equity": 50031.87,
+      "cum_r": 4.69
+    },
+    {
+      "date": "2026-11-18",
+      "equity": 49616.27,
+      "cum_r": 1.93
+    },
+    {
+      "date": "2026-11-23",
+      "equity": 49114.76,
+      "cum_r": -1.44
+    },
+    {
+      "date": "2026-11-23",
+      "equity": 49883.33,
+      "cum_r": 3.79
+    },
+    {
+      "date": "2026-11-26",
+      "equity": 50197.92,
+      "cum_r": 5.96
+    },
+    {
+      "date": "2026-11-27",
+      "equity": 52689.1,
+      "cum_r": 22.24
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 55647.6,
+      "cum_r": 40.6
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 58445.17,
+      "cum_r": 57.35
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 57349.22,
+      "cum_r": 51.05
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 58638.33,
+      "cum_r": 58.58
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 58921.84,
+      "cum_r": 60.21
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 59421.18,
+      "cum_r": 63.12
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 59284.6,
+      "cum_r": 62.37
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 59934.05,
+      "cum_r": 66.06
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 62518.22,
+      "cum_r": 80.42
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 68547.87,
+      "cum_r": 111.36
+    }
+  ],
+  "recent_trades": [
+    {
+      "market": "US",
+      "ticker": "PLTR",
+      "direction": "LONG",
+      "setup_type": "Pullback to Rising EMA",
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-21",
+      "entry_price": 182.96,
+      "stop_price": 177.693,
+      "exit_price": 207.04,
+      "stop_pct": 2.88,
+      "r_multiple": 4.29,
+      "return_pct_equity": 1.286,
+      "days_held": 3,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "PANW",
+      "direction": "LONG",
+      "setup_type": "Pullback to Rising EMA",
+      "entry_date": "2026-12-15",
+      "exit_date": "2026-12-21",
+      "entry_price": 439.64,
+      "stop_price": 424.253,
+      "exit_price": 493.26,
+      "stop_pct": 3.5,
+      "r_multiple": 3.36,
+      "return_pct_equity": 1.009,
+      "days_held": 4,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "NOW",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-21",
+      "entry_price": 92.8,
+      "stop_price": 94.854,
+      "exit_price": 78.59,
+      "stop_pct": 2.21,
+      "r_multiple": 6.28,
+      "return_pct_equity": 1.884,
+      "days_held": 16,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "NET",
+      "direction": "LONG",
+      "setup_type": "Pullback to Rising EMA",
+      "entry_date": "2026-12-15",
+      "exit_date": "2026-12-21",
+      "entry_price": 343.54,
+      "stop_price": 331.516,
+      "exit_price": 398.0,
+      "stop_pct": 3.5,
+      "r_multiple": 4.25,
+      "return_pct_equity": 1.275,
+      "days_held": 4,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "CRM",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-11-30",
+      "exit_date": "2026-12-21",
+      "entry_price": 193.017,
+      "stop_price": 197.509,
+      "exit_price": 155.35,
+      "stop_pct": 2.33,
+      "r_multiple": 7.53,
+      "return_pct_equity": 2.258,
+      "days_held": 15,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "COIN",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-21",
+      "entry_price": 100.59,
+      "stop_price": 104.111,
+      "exit_price": 96.83,
+      "stop_pct": 3.5,
+      "r_multiple": 1.31,
+      "return_pct_equity": 0.392,
+      "days_held": 7,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "APP",
+      "direction": "LONG",
+      "setup_type": "Pullback to Rising EMA",
+      "entry_date": "2026-12-08",
+      "exit_date": "2026-12-21",
+      "entry_price": 433.38,
+      "stop_price": 418.212,
+      "exit_price": 496.16,
+      "stop_pct": 3.5,
+      "r_multiple": 3.92,
+      "return_pct_equity": 1.175,
+      "days_held": 9,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "ADSK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-21",
+      "entry_price": 230.95,
+      "stop_price": 236.308,
+      "exit_price": 215.97,
+      "stop_pct": 2.32,
+      "r_multiple": 2.78,
+      "return_pct_equity": 0.833,
+      "days_held": 7,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "HK",
+      "ticker": "9999.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-17",
+      "exit_date": "2026-12-21",
+      "entry_price": 166.6,
+      "stop_price": 169.206,
+      "exit_price": 169.206,
+      "stop_pct": 1.56,
+      "r_multiple": -1.05,
+      "return_pct_equity": -0.315,
+      "days_held": 2,
+      "exit_reason": "STOP_LOSS",
+      "trimmed_3r": false
+    },
+    {
+      "market": "HK",
+      "ticker": "9988.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-21",
+      "entry_price": 85.3,
+      "stop_price": 86.91,
+      "exit_price": 84.45,
+      "stop_pct": 1.89,
+      "r_multiple": 0.85,
+      "return_pct_equity": 0.255,
+      "days_held": 7,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": true
+    },
+    {
+      "market": "HK",
+      "ticker": "3690.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-21",
+      "entry_price": 68.95,
+      "stop_price": 70.11,
+      "exit_price": 70.11,
+      "stop_pct": 1.68,
+      "r_multiple": -1.05,
+      "return_pct_equity": -0.315,
+      "days_held": 3,
+      "exit_reason": "STOP_LOSS",
+      "trimmed_3r": false
+    },
+    {
+      "market": "HK",
+      "ticker": "1810.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-21",
+      "entry_price": 24.64,
+      "stop_price": 25.015,
+      "exit_price": 24.7,
+      "stop_pct": 1.52,
+      "r_multiple": -0.21,
+      "return_pct_equity": -0.063,
+      "days_held": 3,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": false
+    },
+    {
+      "market": "HK",
+      "ticker": "1211.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-16",
+      "exit_date": "2026-12-21",
+      "entry_price": 55.55,
+      "stop_price": 57.108,
+      "exit_price": 56.3,
+      "stop_pct": 2.81,
+      "r_multiple": -0.53,
+      "return_pct_equity": -0.159,
+      "days_held": 3,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": false
+    },
+    {
+      "market": "US",
+      "ticker": "MSTR",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-11-05",
+      "exit_date": "2026-12-18",
+      "entry_price": 129.3,
+      "stop_price": 133.826,
+      "exit_price": 59.15,
+      "stop_pct": 3.5,
+      "r_multiple": 13.58,
+      "return_pct_equity": 4.073,
+      "days_held": 30,
+      "exit_reason": "TIME_EXIT",
+      "trimmed_3r": true
+    },
+    {
+      "market": "HK",
+      "ticker": "2899.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-18",
+      "entry_price": 25.06,
+      "stop_price": 25.536,
+      "exit_price": 25.04,
+      "stop_pct": 1.9,
+      "r_multiple": -0.01,
+      "return_pct_equity": -0.002,
+      "days_held": 4,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": false
+    },
+    {
+      "market": "HK",
+      "ticker": "0981.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-18",
+      "entry_price": 50.6,
+      "stop_price": 51.454,
+      "exit_price": 51.454,
+      "stop_pct": 1.69,
+      "r_multiple": -1.05,
+      "return_pct_equity": -0.315,
+      "days_held": 4,
+      "exit_reason": "STOP_LOSS",
+      "trimmed_3r": false
+    },
+    {
+      "market": "HK",
+      "ticker": "0669.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-11",
+      "exit_date": "2026-12-18",
+      "entry_price": 134.1,
+      "stop_price": 137.05,
+      "exit_price": 134.1,
+      "stop_pct": 2.2,
+      "r_multiple": 0.4,
+      "return_pct_equity": 0.12,
+      "days_held": 5,
+      "exit_reason": "BE_STOP",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "TSLA",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-15",
+      "exit_date": "2026-12-17",
+      "entry_price": 366.18,
+      "stop_price": 375.695,
+      "exit_price": 375.695,
+      "stop_pct": 2.6,
+      "r_multiple": -1.05,
+      "return_pct_equity": -0.315,
+      "days_held": 2,
+      "exit_reason": "STOP_LOSS",
+      "trimmed_3r": false
+    },
+    {
+      "market": "US",
+      "ticker": "RIVN",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-15",
+      "exit_date": "2026-12-17",
+      "entry_price": 11.61,
+      "stop_price": 12.0,
+      "exit_price": 12.0,
+      "stop_pct": 3.36,
+      "r_multiple": -1.05,
+      "return_pct_equity": -0.315,
+      "days_held": 2,
+      "exit_reason": "STOP_LOSS",
+      "trimmed_3r": false
+    },
+    {
+      "market": "US",
+      "ticker": "NVDA",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-17",
+      "entry_price": 151.72,
+      "stop_price": 153.89,
+      "exit_price": 137.77,
+      "stop_pct": 1.43,
+      "r_multiple": 5.86,
+      "return_pct_equity": 1.759,
+      "days_held": 11,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": true
+    },
+    {
+      "market": "US",
+      "ticker": "MRNA",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-15",
+      "exit_date": "2026-12-17",
+      "entry_price": 218.63,
+      "stop_price": 226.282,
+      "exit_price": 226.282,
+      "stop_pct": 3.5,
+      "r_multiple": -1.05,
+      "return_pct_equity": -0.315,
+      "days_held": 2,
+      "exit_reason": "STOP_LOSS",
+      "trimmed_3r": false
+    },
+    {
+      "market": "US",
+      "ticker": "ASTS",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-17",
+      "entry_price": 27.94,
+      "stop_price": 28.918,
+      "exit_price": 25.96,
+      "stop_pct": 3.5,
+      "r_multiple": 2.12,
+      "return_pct_equity": 0.636,
+      "days_held": 9,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": true
+    },
+    {
+      "market": "HK",
+      "ticker": "1308.HK",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-17",
+      "entry_price": 41.5,
+      "stop_price": 42.413,
+      "exit_price": 41.9,
+      "stop_pct": 2.2,
+      "r_multiple": -0.49,
+      "return_pct_equity": -0.146,
+      "days_held": 5,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": false
+    },
+    {
+      "market": "US",
+      "ticker": "RDDT",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-14",
+      "exit_date": "2026-12-16",
+      "entry_price": 94.11,
+      "stop_price": 96.709,
+      "exit_price": 96.709,
+      "stop_pct": 2.76,
+      "r_multiple": -1.05,
+      "return_pct_equity": -0.315,
+      "days_held": 2,
+      "exit_reason": "STOP_LOSS",
+      "trimmed_3r": false
+    },
+    {
+      "market": "US",
+      "ticker": "LRCX",
+      "direction": "SHORT",
+      "setup_type": "Weak Bounce Short",
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-16",
+      "entry_price": 196.5,
+      "stop_price": 201.382,
+      "exit_price": 184.87,
+      "stop_pct": 2.48,
+      "r_multiple": 2.42,
+      "return_pct_equity": 0.727,
+      "days_held": 8,
+      "exit_reason": "EMA9_TRAIL",
+      "trimmed_3r": true
+    }
+  ]
+}
