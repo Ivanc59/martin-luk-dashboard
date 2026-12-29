@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 14:00 HKT",
+  "updated_at": "2026-12-29 17:08 HKT",
   "guidance": {
     "US": "多頭＋資金流入：優先做多強勢回踩 (LONG)",
     "HK": "趨勢偏空但有資金承接：主力 SHORT，精選少量高分 LONG"
@@ -65,13 +65,13 @@
       "market": "HK",
       "symbol": "2800.HK",
       "label": "盈富基金",
-      "price": 22.76,
-      "change_pct": -0.09,
-      "ema9": 22.53,
-      "ema21": 22.65,
+      "price": 22.66,
+      "change_pct": -0.53,
+      "ema9": 22.51,
+      "ema21": 22.64,
       "ema50": 23.16,
-      "cmf20": 0.184,
-      "flow_ratio_5d": null,
+      "cmf20": 0.161,
+      "flow_ratio_5d": 3.58,
       "trend": "震盪偏空",
       "flow_status": "淨流入"
     },
@@ -79,13 +79,13 @@
       "market": "HK",
       "symbol": "3033.HK",
       "label": "南方恒生科技",
-      "price": 3.46,
-      "change_pct": -1.7,
-      "ema9": 3.5,
+      "price": 3.44,
+      "change_pct": -2.27,
+      "ema9": 3.49,
       "ema21": 3.52,
       "ema50": 3.67,
-      "cmf20": -0.016,
-      "flow_ratio_5d": 2.7,
+      "cmf20": -0.028,
+      "flow_ratio_5d": 1.31,
       "trend": "弱勢",
       "flow_status": "中性"
     }
