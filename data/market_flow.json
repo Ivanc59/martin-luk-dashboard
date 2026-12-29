@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29 06:11 HKT",
+  "updated_at": "2026-12-29 14:00 HKT",
   "guidance": {
     "US": "多頭＋資金流入：優先做多強勢回踩 (LONG)",
-    "HK": "偏空＋資金流出：優先做空弱勢反彈 (SHORT)"
+    "HK": "趨勢偏空但有資金承接：主力 SHORT，精選少量高分 LONG"
   },
   "items": [
     {
@@ -14,8 +14,8 @@
       "ema9": 668.84,
       "ema21": 662.44,
       "ema50": 672.19,
-      "cmf20": 0.218,
-      "flow_ratio_5d": 0.93,
+      "cmf20": 0.219,
+      "flow_ratio_5d": 0.95,
       "trend": "強勢",
       "flow_status": "淨流入"
     },
@@ -28,8 +28,8 @@
       "ema9": 727.74,
       "ema21": 724.58,
       "ema50": 733.18,
-      "cmf20": 0.172,
-      "flow_ratio_5d": 3.5,
+      "cmf20": 0.173,
+      "flow_ratio_5d": 3.52,
       "trend": "強勢",
       "flow_status": "淨流入"
     },
@@ -42,7 +42,7 @@
       "ema9": 266.22,
       "ema21": 267.12,
       "ema50": 270.99,
-      "cmf20": -0.014,
+      "cmf20": -0.015,
       "flow_ratio_5d": 1.67,
       "trend": "震盪偏空",
       "flow_status": "中性"
@@ -51,13 +51,13 @@
       "market": "HK",
       "symbol": "^HSI",
       "label": "恒生指數",
-      "price": 22697.41,
-      "change_pct": 0.46,
-      "ema9": 22353.01,
-      "ema21": 22464.74,
-      "ema50": 23001.58,
-      "cmf20": 0.319,
-      "flow_ratio_5d": 2.76,
+      "price": 22383.55,
+      "change_pct": -1.38,
+      "ema9": 22359.12,
+      "ema21": 22457.35,
+      "ema50": 22976.7,
+      "cmf20": 0.256,
+      "flow_ratio_5d": 4.3,
       "trend": "震盪偏空",
       "flow_status": "淨流入"
     },
@@ -65,13 +65,13 @@
       "market": "HK",
       "symbol": "2800.HK",
       "label": "盈富基金",
-      "price": 22.54,
-      "change_pct": -1.05,
-      "ema9": 22.48,
-      "ema21": 22.63,
-      "ema50": 23.15,
-      "cmf20": 0.167,
-      "flow_ratio_5d": 4.28,
+      "price": 22.76,
+      "change_pct": -0.09,
+      "ema9": 22.53,
+      "ema21": 22.65,
+      "ema50": 23.16,
+      "cmf20": 0.184,
+      "flow_ratio_5d": null,
       "trend": "震盪偏空",
       "flow_status": "淨流入"
     },
@@ -79,15 +79,15 @@
       "market": "HK",
       "symbol": "3033.HK",
       "label": "南方恒生科技",
-      "price": 3.52,
-      "change_pct": 0.97,
+      "price": 3.46,
+      "change_pct": -1.7,
       "ema9": 3.5,
-      "ema21": 3.53,
-      "ema50": 3.68,
-      "cmf20": -0.061,
-      "flow_ratio_5d": 3.02,
-      "trend": "震盪偏空",
-      "flow_status": "淨流出"
+      "ema21": 3.52,
+      "ema50": 3.67,
+      "cmf20": -0.016,
+      "flow_ratio_5d": 2.7,
+      "trend": "弱勢",
+      "flow_status": "中性"
     }
   ]
 }
