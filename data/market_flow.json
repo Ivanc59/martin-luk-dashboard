@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 06:09 HKT",
+  "updated_at": "2027-01-01 13:14 HKT",
   "guidance": {
     "US": "偏空＋資金流出：優先做空弱勢反彈 (SHORT)",
     "HK": "趨勢偏空但有資金承接：主力 SHORT，精選少量高分 LONG"
@@ -51,14 +51,14 @@
       "market": "HK",
       "symbol": "^HSI",
       "label": "恒生指數",
-      "price": 22723.81,
-      "change_pct": 1.01,
-      "ema9": 22453.97,
-      "ema21": 22484.78,
-      "ema50": 22948.67,
-      "cmf20": 0.147,
-      "flow_ratio_5d": 1.58,
-      "trend": "震盪偏空",
+      "price": 22773.48,
+      "change_pct": 0.22,
+      "ema9": 22517.87,
+      "ema21": 22511.02,
+      "ema50": 22941.8,
+      "cmf20": 0.159,
+      "flow_ratio_5d": 1.44,
+      "trend": "強勢",
       "flow_status": "淨流入"
     },
     {
